@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>珍寶閣 Jumbo Court｜高價收購洋酒、中國古董瓷器、舊字畫、80年代懷舊CD、名貴手錶</title>
+  <meta name="description" content="珍寶閣 Jumbo Court 專業高價收購洋酒、中國古董瓷器、舊字畫、80年代懷舊CD、名貴手錶。五間店舖遍佈香港，歡迎 WhatsApp / WeChat 查詢及免費估價。" />
+  <meta name="keywords" content="珍寶閣,Jumbo Court,高價收購洋酒,中國古董瓷器,舊字畫,80年代懷舊CD,名貴手錶,香港收購,免費估價" />
+
+  <meta property="og:title" content="珍寶閣 Jumbo Court" />
+  <meta property="og:description" content="高價收購洋酒、中國古董瓷器、舊字畫、80年代懷舊CD、名貴手錶" />
+  <meta property="og:type" content="website" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-wrap">
+      <div class="brand">
+        <div class="brand-cn">珍寶閣</div>
+        <div class="brand-en">Jumbo Court</div>
+      </div>
+
+      <nav class="nav">
+        <a href="#home">首頁 / Home</a>
+        <a href="#services">收購項目 / Services</a>
+        <a href="#about">關於我們 / About</a>
+        <a href="#locations">分店地址 / Locations</a>
+        <a href="#faq">常見問題 / FAQ</a>
+        <a href="#contact">聯絡我們 / Contact</a>
+      </nav>
+
+      <a class="btn btn-gold" href="[wa.me](https://wa.me/85256623966)" target="_blank" rel="noopener">WhatsApp 查詢</a>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-text">
+        <p class="hero-tag">珍寶閣 Jumbo Court</p>
+        <h1>高價收購洋酒、中國古董瓷器、舊字畫、80年代懷舊CD、名貴手錶</h1>
+        <h2>We Buy Fine Liquor, Chinese Antique Porcelain, Old Paintings & Calligraphy, 1980s Nostalgic CDs, and Luxury Watches</h2>
+
+        <p class="hero-description">
+          五間店舖遍佈香港，提供專業估價及誠信收購服務。歡迎把物品照片發送給我們作初步查詢。<br>
+          With five shops across Hong Kong, Jumbo Court offers professional appraisal and fair buying services. Send us photos of your items for a preliminary quotation.
+        </p>
+
+        <div class="hero-buttons">
+          <a class="btn btn-gold" href="[wa.me](https://wa.me/85256623966)" target="_blank" rel="noopener">免費估價 / Free Quote</a>
+          <a class="btn btn-outline" href="#locations">查看分店 / View Shops</a>
+        </div>
+
+        <div class="hero-badges">
+          <span>免費估價 Free Appraisal</span>
+          <span>五間店舖 5 Shops</span>
+          <span>誠信收購 Fair Offers</span>
+          <span>快速回覆 Fast Response</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-heading">
+        <p class="section-tag">收購項目 / What We Buy</p>
+        <h2>專業收購各類珍藏及精品 / We Buy Valuable Collectibles and Fine Items</h2>
+      </div>
+
+      <div class="service-grid">
+        <div class="service-card">
+          <div class="icon">🥃</div>
+          <h3>洋酒 / Fine Liquor</h3>
+          <p>高價收購威士忌、白蘭地、紅酒、香檳、日本威士忌及各類陳年名酒。</p>
+          <p>We buy whisky, cognac, wine, champagne, Japanese whisky, and aged premium liquor.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="icon">🏺</div>
+          <h3>中國古董瓷器 / Chinese Antique Porcelain</h3>
+          <p>收購青花瓷、粉彩、官窯瓷器、民國瓷器、景德鎮精品及古玩擺件。</p>
+          <p>We buy blue-and-white porcelain, famille rose, official kiln porcelain, Republic-era ceramics, Jingdezhen pieces, and antique decorative objects.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="icon">🖼️</div>
+          <h3>舊字畫 / Old Paintings & Calligraphy</h3>
+          <p>收購中國書法、山水畫、花鳥畫、卷軸、舊畫作及名家作品。</p>
+          <p>We buy Chinese calligraphy, landscape paintings, bird-and-flower paintings, scrolls, vintage artworks, and works by known artists.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="icon">💿</div>
+          <h3>80年代懷舊CD / 1980s Nostalgic CDs</h3>
+          <p>收購舊版唱片、絕版CD、黑膠唱片、經典歌手專輯及懷舊音樂收藏。</p>
+          <p>We buy rare CDs, vintage albums, vinyl records, classic singer collections, and nostalgic music collectibles.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="icon">⌚</div>
+          <h3>名貴手錶 / Luxury Watches</h3>
+          <p>高價收購勞力士、歐米茄、百達翡麗、卡地亞及其他名牌手錶。</p>
+          <p>We buy Rolex, Omega, Patek Philippe, Cartier, and other luxury watches.</p>
+        </div>
+
+        <div class="service-card highlight-card">
+          <div class="icon">📱</div>
+          <h3>拍照查詢 / Photo Enquiry</h3>
+          <p>只需把物品照片及基本資料發送到 WhatsApp 或 WeChat，即可作初步估價。</p>
+          <p>Simply send us photos and basic details via WhatsApp or WeChat for a preliminary quote.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-heading center light">
+        <p class="section-tag">關於我們 / About Us</p>
+        <h2>珍寶閣提供專業、可靠、方便的收購服務<br>Jumbo Court Provides Professional, Reliable, and Convenient Buying Services</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>專業估價 / Professional Appraisal</h3>
+          <p>我們會根據物品類型、品牌、年份、保存狀況及市場需求作合理評估。</p>
+          <p>We assess items based on category, brand, age, condition, and market demand.</p>
+        </div>
+
+        <div class="about-card">
+          <h3>誠信交易 / Fair and Honest Buying</h3>
+          <p>以清晰直接的方式與客戶溝通，讓整個查詢及出售過程更安心。</p>
+          <p>We communicate clearly and directly to make the selling process straightforward and secure.</p>
+        </div>
+
+        <div class="about-card">
+          <h3>五間分店 / Five Shop Locations</h3>
+          <p>設有五間店舖，方便港九新界不同地區客戶親臨查詢。</p>
+          <p>With five shops across Hong Kong, Kowloon, and the New Territories, visiting us is easy and convenient.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section process" id="process">
+    <div class="container">
+      <div class="section-heading center">
+        <p class="section-tag">收購流程 / How It Works</p>
+        <h2>簡單三步 / 3 Simple Steps</h2>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-card">
+          <div class="step">01</div>
+          <h3>發送照片 / Send Photos</h3>
+          <p>透過 WhatsApp 或 WeChat 發送物品照片及基本資料。</p>
+          <p>Send us photos and basic item details through WhatsApp or WeChat.</p>
+        </div>
+
+        <div class="process-card">
+          <div class="step">02</div>
+          <h3>初步估價 / Initial Quote</h3>
+          <p>我們根據圖片及資料提供初步估價。</p>
+          <p>We provide a preliminary quote based on your photos and details.</p>
+        </div>
+
+        <div class="process-card">
+          <div class="step">03</div>
+          <h3>到店洽談 / Visit the Shop</h3>
+          <p>確認後可到分店進一步檢查及交易。</p>
+          <p>After confirmation, visit one of our shops for inspection and transaction.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section locations" id="locations">
+    <div class="container">
+      <div class="section-heading">
+        <p class="section-tag">分店地址 / Shop Locations</p>
+        <h2>五間店舖，方便到訪 / Five Shops Across Hong Kong</h2>
+      </div>
+
+      <div class="location-grid">
+        <div class="location-card">
+          <h3>1. 上環 / Sheung Wan</h3>
+          <p>皇後大道中328號</p>
+          <p>328 Queen’s Road Central</p>
+        </div>
+
+        <div class="location-card">
+          <h3>2. 跑馬地 / Happy Valley</h3>
+          <p>源遠街1號（街市對面）</p>
+          <p>1 Yuen Yuen Street (Opposite the Market)</p>
+        </div>
+
+        <div class="location-card">
+          <h3>3. 灣仔 / Wan Chai</h3>
+          <p>灣仔道80號地鋪</p>
+          <p>G/F, 80 Wan Chai Road</p>
+        </div>
+
+        <div class="location-card">
+          <h3>4. 香港仔 / Aberdeen</h3>
+          <p>香港仔大道171號（郵局隔離）</p>
+          <p>171 Aberdeen Main Road (Next to the Post Office)</p>
+        </div>
+
+        <div class="location-card">
+          <h3>5. 屯門 / Tuen Mun</h3>
+          <p>屯門新墟鄉事會路111號</p>
+          <p>111 Heung Sze Wui Road, Tuen Mun San Hui</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section faq" id="faq">
+    <div class="container">
+      <div class="section-heading center">
+        <p class="section-tag">常見問題 / FAQ</p>
+        <h2>查詢前你可能想知道 / Before You Enquire</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>是否提供免費估價？ / Do you offer free appraisal?</h3>
+          <p>是的，我們提供初步免費估價。歡迎先發送照片查詢。 / Yes, we offer a free preliminary appraisal. You are welcome to send us photos first.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>可以透過 WhatsApp 或 WeChat 聯絡嗎？ / Can I contact you via WhatsApp or WeChat?</h3>
+          <p>可以，歡迎使用以下號碼查詢。 / Yes, you may contact us using the numbers below.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>哪些物品適合先拍照查詢？ / What items are suitable for photo enquiry?</h3>
+          <p>洋酒、瓷器、字畫、CD、名錶都適合先拍照作初步評估。 / Liquor, porcelain, paintings, CDs, and watches are all suitable for preliminary photo enquiry.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>是否一定要到店？ / Do I need to visit a shop?</h3>
+          <p>初步查詢可先在線上進行，如需進一步檢查及交易，可到分店安排。 / Initial enquiry can be done online. For further inspection and transaction, you may visit one of our shops.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="container contact-wrap">
+      <div class="contact-text">
+        <p class="section-tag">聯絡我們 / Contact Us</p>
+        <h2>歡迎即時查詢 / Contact Us for a Quick Quote</h2>
+        <p>
+          如你有洋酒、中國古董瓷器、舊字畫、80年代懷舊CD或名貴手錶，歡迎把照片發送給我們。<br>
+          If you have fine liquor, Chinese antique porcelain, old paintings, nostalgic CDs, or luxury watches, send us photos for a quick quotation.
+        </p>
+      </div>
+
+      <div class="contact-box">
+        <p><strong>店舖名稱 / Shop Name:</strong> 珍寶閣 Jumbo Court</p>
+        <p><strong>WhatsApp:</strong> 5662 3966</p>
+        <p><strong>WeChat:</strong> 5338 9691 / 9290 8800</p>
+
+        <div class="contact-buttons">
+          <a class="btn btn-gold full" href="[wa.me](https://wa.me/85256623966)" target="_blank" rel="noopener">WhatsApp 5662 3966</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div class="footer-brand">
+        <h3>珍寶閣 Jumbo Court</h3>
+        <p>高價收購洋酒、中國古董瓷器、舊字畫、80年代懷舊CD、名貴手錶</p>
+        <p>Fine Liquor · Chinese Antique Porcelain · Old Paintings & Calligraphy · 1980s Nostalgic CDs · Luxury Watches</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-actions">
+    <a class="floating-btn whatsapp" href="[wa.me](https://wa.me/85256623966)" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+
+</body>
+</html>
